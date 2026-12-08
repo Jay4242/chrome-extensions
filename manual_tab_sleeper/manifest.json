@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Manual Tab Sleeper",
+  "version": "1.0.0",
+  "description": "Right-click a tab to make it inactive, or click the toolbar button to make all other tabs in this window inactive.",
+  "minimum_chrome_version": "109",
+  "permissions": ["contextMenus", "scripting", "tabs"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Make all other tabs inactive"
+  },
+  "commands": {
+    "sleep-selected-tabs": {
+      "suggested_key": {
+        "default": "Alt+Shift+S"
+      },
+      "description": "Make selected (highlighted) tabs inactive"
+    },
+    "sleep-other-tabs": {
+      "description": "Make all other tabs in this window inactive"
+    }
+  }
+}
